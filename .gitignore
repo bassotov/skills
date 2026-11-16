@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# never commit a workspace or Telegram login
+*.session
+*.session-journal
+*.config
+ContactsCleanup/
