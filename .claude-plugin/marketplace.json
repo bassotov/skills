@@ -1,0 +1,33 @@
+{
+  "name": "bassotov",
+  "description": "Agent skills by Pasha Barbashin: your year as a page, and a cleanup of your phone contacts",
+  "owner": {
+    "name": "Pasha Barbashin",
+    "url": "https://barbash.in"
+  },
+  "plugins": [
+    {
+      "name": "wrapped",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./wrapped"
+      ],
+      "description": "Your year as a page you'd be happy to post: an interview, your real numbers, a look you choose, and share images",
+      "homepage": "https://barbash.in/wrapped-skill",
+      "repository": "https://github.com/bassotov/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "contacts-cleanup",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./contacts-cleanup"
+      ],
+      "description": "Guided cleanup of your phone contacts: backup, keep or delete, merges, names and numbers, Telegram links and photos",
+      "repository": "https://github.com/bassotov/skills",
+      "license": "MIT"
+    }
+  ]
+}
