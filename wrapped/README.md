@@ -51,6 +51,10 @@ It starts with four questions you answer with a tap. Have at hand: your username
 
 It needs Python 3.9+ (a Mac offers to install it the first time) and Chrome, Edge, Brave or Chromium for the images. Chat apps bring their own Python. What is different there: [reference/places.md](reference/places.md).
 
+## Without any of that
+
+Any chat will do. It asks the questions and writes your year as a block of text, and [barbash.in/wrapped-skill/make](https://barbash.in/wrapped-skill/make) turns that into the page, in your browser. Drawings made only for you and the full set of share images need the skill itself.
+
 ## Privacy
 
 Your numbers stay on your computer. The scripts that read exports send nothing anywhere. Building a page downloads typefaces (Google Fonts) and logos (Simple Icons), or the same files from npm where those two are blocked, and puts them into the file, so the finished page loads nothing from anybody. It is published only when you say so. As with anything you tell an AI, what you say and show it in the chat goes to the company that runs it. In a chat app the page is also built on that company's computers.

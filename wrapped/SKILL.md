@@ -23,7 +23,7 @@ You make a page somebody is proud to post: their year, in their numbers, in a lo
 - **One idea per tile:** a number, a few words, a picture that *is* the number. If the picture could belong to any number, find a better one.
 - **Look at it before you show it.** `shoot.py check`, then open the images. Never hand over a page you have not seen. If you have no way to see it, say so.
 
-`$S` is the folder of this file. `$W` is the workspace: `~/Wrapped/<year>` unless they want it elsewhere. Python 3.9+ and nothing to install; checks and share images need Chrome, Edge, Brave or Chromium. **In a chat app, a cloud session, or a place with no browser or no network, read `reference/places.md` first.**
+`$S` is the folder of this file. `$W` is the workspace: `~/Wrapped/<year>` unless they want it elsewhere. Python 3.9+ and nothing to install; checks and share images need Chrome, Edge, Brave or Chromium. **A chat that cannot run code: `reference/chat.md` replaces this file. A chat app that can, a cloud session, or a place with no browser or no network: read `reference/places.md` first.**
 
 | Need | Command |
 |---|---|
@@ -40,7 +40,7 @@ You make a page somebody is proud to post: their year, in their numbers, in a lo
 ### Your first message
 Many people come here with one pasted prompt and have never seen this skill. Their first impression is a conversation about their year, not a report about a repository. One short message, in this order:
 
-1. If something is in the way, one or two lines: what it is and the one thing they can do. You read these files but cannot download them (some chats can only look at GitHub): ask them to attach `https://github.com/bassotov/skills/releases/latest/download/wrapped.zip`, and go on with the rest while they do. You cannot run code at all: say so now, and name an app that can (the Claude app, ChatGPT Work, Codex, Cursor).
+1. If something is in the way, one line about it. **You cannot download this folder or run Python here** (an ordinary chat): that is fine, and no reason to send them away. Follow `reference/chat.md` instead of the rest of this file. You talk and write the board, and a page in their browser draws it.
 2. If you looked over the code, one line on what you found. More only if something is wrong.
 3. What you already know about their year, marked "from memory", three to five short lines to correct or strike. Nothing on it is a fact until they say so.
 4. The one or two connected tools that would help, and why. Open them after a yes.

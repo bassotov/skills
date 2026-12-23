@@ -13,7 +13,7 @@ A preview or an artifact is fine while only they can see it. Making it public is
 
 ## What cannot be reached
 
-- **This skill itself:** you can read it on GitHub but not download it. Ask for `wrapped.zip` (the link is in SKILL.md, "Your first message") and use the time to hear about their year. The zip builds without any network.
+- **This skill itself:** you can read it on GitHub but not download it. Then work as in `chat.md`. If they want pictures of their own (`own.js`) or every share image, they can attach `https://github.com/bassotov/skills/releases/latest/download/wrapped.zip`: it builds without any network.
 - **Google Fonts and jsDelivr:** the build then takes the same typefaces and logos from the npm registry by itself. If that is closed too, it says so, the page uses the system's letters, and `uncut` still works, because it comes with the skill. Tell them before they choose a look, and name the setting that opens the network if their app has one.
 - **github.com, for their contributions:** a screenshot of the calendar on their profile.
 - **Nothing at all:** the interview, the storyboard and the page still work.
@@ -30,7 +30,7 @@ Do not install a browser on their computer without asking.
 
 ## Without Python
 
-On Windows it can be `py -3`. A Mac that never had it offers Apple's command line tools the first time `python3` or `git` runs: say what that window is before it appears, and that it takes a few minutes. If you cannot run code at all, do the interview and the storyboard, stop there, and tell them which app can finish it. Do not write a page by hand and call it this one.
+On Windows it can be `py -3`. A Mac that never had it offers Apple's command line tools the first time `python3` or `git` runs: say what that window is before it appears, and that it takes a few minutes. If you cannot run code at all, `chat.md` is the way. Do not write a page by hand and call it this one.
 
 ## Without a question tool
 
