@@ -1,11 +1,22 @@
 {
   "name": "bassotov",
-  "description": "Agent skills by Pasha Barbashin: your year as a page, and a cleanup of your phone contacts",
+  "description": "Agent skills by Pasha Barbashin: learn how a website is made, your year as a page, and a cleanup of your phone contacts",
   "owner": {
     "name": "Pasha Barbashin",
     "url": "https://barbash.in"
   },
   "plugins": [
+    {
+      "name": "design-capture",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./design-capture"
+      ],
+      "description": "Paste a URL, learn how it was made: layers, real fonts, motion and spacing, then a DESIGN.md for your own project",
+      "repository": "https://github.com/bassotov/skills",
+      "license": "MIT"
+    },
     {
       "name": "wrapped",
       "source": "./",

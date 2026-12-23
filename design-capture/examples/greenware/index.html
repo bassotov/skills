@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#D3DED6">
+<title>Greenware: know what’s in the kiln</title>
+<meta name="description" content="An invented product. This page is an example made with the design-capture skill.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--page:#D3DED6;--frame:#E9EFEA;--surface:#FBFCF9;--ink:#1D2320;--muted:#53605A;--line:rgb(29 35 32/.1);--cobalt:#1E3FA6;
+  --iron:#8A4326;--ash:#C9B48A;--celadon:#86A998;--ease:cubic-bezier(.23,1,.32,1);background:var(--page)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--page);color:var(--ink);font:400 19px/1.5 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.page{overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+nav{display:flex;align-items:center;gap:32px;padding:26px 0;font-size:16px;font-weight:500}
+nav .logo{font:700 23px/1 "Bricolage Grotesque";letter-spacing:-.03em;margin-right:auto}
+nav a:not(.logo){color:var(--muted)}nav a:hover{color:var(--ink)}
+h1{font:700 clamp(46px,5.5vw,80px)/.98 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em;margin-top:clamp(40px,7vh,76px);max-width:12ch}
+.lead{display:flex;align-items:end;justify-content:space-between;gap:48px;margin-top:26px}
+.lead p{max-width:31em;color:#3d4843;text-wrap:pretty}
+.go{flex:none;display:inline-flex;align-items:center;height:52px;padding:0 26px;border-radius:99px;background:var(--cobalt);color:#fff;font-weight:550;font-size:17px;transition:transform .15s cubic-bezier(.25,.46,.45,.94),background .15s}
+.go:hover{background:#17338a}.go:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:8px}.go:focus-visible{border-radius:99px}
+
+/* The window, back to front */
+.stage{position:relative;margin-top:74px;height:680px}
+.sheet{position:absolute;inset:0;border-radius:22px;background:var(--frame);height:300px}
+.sheet:nth-child(1){inset-inline:84px;top:-21px;opacity:.25}
+.sheet:nth-child(2){inset-inline:56px;top:-15px;opacity:.45}
+.sheet:nth-child(3){inset-inline:28px;top:-8px;opacity:.7}
+.window{position:absolute;inset:0 0 auto;height:740px;border-radius:22px;background:var(--frame);box-shadow:0 14px 70px rgb(74 104 88/.27),0 1px 2px rgb(74 104 88/.2);display:grid;grid-template-columns:216px 1fr;padding:8px;isolation:isolate}
+.window::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(135deg,#fff,rgb(255 255 255/0) 46%);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none;z-index:3}
+.window::after{content:"";position:absolute;inset:0;border-radius:inherit;opacity:.13;mix-blend-mode:multiply;pointer-events:none;z-index:2;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .36 0 0 0 0 .32 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.side{padding:18px 12px;font-size:15px;font-weight:500;color:var(--muted)}
+.side b{display:block;font:650 17px/1 "Bricolage Grotesque";color:var(--ink);letter-spacing:-.02em;padding:0 10px 20px}
+.side span{display:flex;justify-content:space-between;padding:8px 10px;border-radius:8px}
+.side .on{background:var(--surface);color:var(--ink)}
+.side i{font-style:normal;font-variant-numeric:tabular-nums;opacity:.7}
+.side small{display:block;font-size:13px;padding:22px 10px 6px}
+.panel{background:var(--surface);border-radius:14px;box-shadow:0 0 0 1px var(--line);padding:26px 30px;display:grid;grid-template-columns:1fr 292px;grid-template-rows:auto 1fr;gap:20px 40px;min-width:0}
+.head{grid-column:1/-1;display:flex;align-items:baseline;gap:14px}
+.head h2{font:650 26px/1.1 "Bricolage Grotesque";letter-spacing:-.02em}
+.head p{color:var(--muted);font-size:15px}
+.head .t{margin-left:auto;font:650 26px/1 "Bricolage Grotesque";letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--cobalt)}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font:500 13px "Hanken Grotesk";fill:var(--muted)}
+.shelf{border-radius:12px;background:#eef1ec;padding:12px 14px 13px;margin-bottom:12px}
+.shelf p{display:flex;justify-content:space-between;font-size:14px;font-weight:500;margin-bottom:9px}
+.shelf p span{color:var(--muted);font-weight:400}
+.shelf svg{display:block;width:100%}
+.fade{position:absolute;z-index:4;left:-180px;right:-180px;top:290px;bottom:-170px;background:linear-gradient(-4deg,var(--page) 42%,rgb(211 222 214/0) 74%);pointer-events:none}
+.card{position:absolute;z-index:5;left:248px;bottom:72px;width:384px;background:var(--surface);border-radius:14px;padding:20px 22px;box-shadow:0 0 0 1px var(--line),0 18px 44px rgb(60 88 73/.28)}
+.card strong{display:block;font:650 24px/1.12 "Bricolage Grotesque";letter-spacing:-.02em}
+.card span{display:block;margin-top:7px;font-size:16px;line-height:1.4;color:var(--muted)}
+footer{position:relative;z-index:6;padding:44px 0 40px;font-size:16px;color:var(--muted)}footer a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise 1.2s var(--ease) both}.card.rise{animation-delay:.25s}
+  @keyframes rise{from{translate:0 32px;opacity:0;filter:blur(6px)}}
+}
+@media (max-width:820px){
+  .wrap{width:calc(100% - 40px)}nav{padding:20px 0;gap:20px}nav a:not(.logo):not(:last-child){display:none}
+  h1{margin-top:36px}.lead{display:block;margin-top:18px}.lead p{font-size:18px}.go{margin-top:24px}
+  /* Cropped at real size, never shrunk */
+  .stage{margin-top:56px;height:560px}.window,.sheet{width:1000px;right:auto}
+  .sheet:nth-child(1){left:42px;width:916px}.sheet:nth-child(2){left:28px;width:944px}.sheet:nth-child(3){left:14px;width:972px}
+  .window{grid-template-columns:0 1fr;height:530px}.side{display:none}.panel{grid-column:1/-1;padding:22px;grid-template-columns:560px 1fr}
+  .head{justify-content:start}.head .t{margin-left:0;order:-1}
+  .fade{left:-40px;right:-40px;width:auto;top:190px}.card{left:0;right:0;width:auto;bottom:44px}
+}
+</style>
+</head>
+<body><div class="page">
+<div class="wrap">
+  <nav><a class="logo" href="#">Greenware</a><a href="#">Firings</a><a href="#">Glazes</a><a href="#">Log in</a></nav>
+  <main>
+    <h1>Know what’s in the kiln.</h1>
+    <div class="lead">
+      <p>Eleven potters, two kilns, one clipboard that keeps getting wet. Greenware remembers whose bowl is on which shelf, and tells everyone when it’s safe to open the door.</p>
+      <a class="go" href="#">Set up your kiln room</a>
+    </div>
+    <div class="stage">
+      <div class="sheet"></div><div class="sheet"></div><div class="sheet"></div>
+      <div class="window rise" role="img" aria-label="The Greenware app: a cone 6 glaze firing at 1,161 °C, and what is on each shelf">
+        <div class="side"><b>Dockside Clay</b><span class="on">Kiln 2 <i>1,161°</i></span><span>Kiln 1 <i>empty</i></span><span>Waiting to fire <i>34</i></span><small>Studio</small><span>Members <i>11</i></span><span>Glaze tests <i>58</i></span><span>Clay orders</span></div>
+        <div class="panel">
+          <div class="head"><h2>Cone 6 glaze</h2><p>Loaded by Ines, lit at 6:10</p><div class="t">1,161 °C</div></div>
+          <div class="chart"><svg viewBox="0 0 640 400" id="chart"></svg></div>
+          <div id="shelves"></div>
+        </div>
+      </div>
+      <div class="fade"></div>
+      <div class="card rise"><strong>Cone 6 at 14:40.<br>Open it tomorrow, after 9.</strong><span>Ana, Tom and Yusuf have pots inside. They’ve been told.</span></div>
+    </div>
+  </main>
+  <footer>Greenware is invented. The page is an example from <a href="https://github.com/bassotov/skills/tree/master/design-capture">design-capture</a>: techniques learned from linear.app, everything else its own.</footer>
+</div></div>
+<script>
+// A real cone 6 schedule: 145°/h to 600, 200°/h to 1100, 61°/h to 1222, hold 15 min, let it cool.
+const plan=[[0,20],[4,600],[6.5,1100],[8.5,1222],[8.75,1222],[10,1010],[12,800],[14,640]], now=7.5;
+const X=h=>46+h/14*584, Y=t=>372-t/1300*350;
+const at=h=>{for(let i=1;i<plan.length;i++)if(h<=plan[i][0]){const[a,b]=[plan[i-1],plan[i]];return a[1]+(b[1]-a[1])*(h-a[0])/(b[0]-a[0])}};
+const line=p=>p.map(([h,t],i)=>(i?'L':'M')+X(h).toFixed(1)+' '+Y(t).toFixed(1)).join('');
+const real=[];for(let h=0;h<=now+.001;h+=.25)real.push([h,at(h)+(Math.sin(h*2.3)*9-5)*Math.min(1,h,(now-h)/1.5)]);
+let s='';
+for(const t of[0,300,600,900,1200])s+=`<line x1="46" x2="630" y1="${Y(t)}" y2="${Y(t)}" stroke="rgb(29 35 32/.09)"/><text x="36" y="${Y(t)+4}" text-anchor="end">${t.toLocaleString('en')}</text>`;
+s+=`<path d="${line(plan)}" fill="none" stroke="#9fb0a6" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>`;
+s+=`<path d="${line(real)}L${X(now)} ${Y(0)}L${X(0)} ${Y(0)}Z" fill="#1E3FA6" opacity=".07"/><path d="${line(real)}" fill="none" stroke="#1E3FA6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+s+=`<circle cx="${X(now)}" cy="${Y(at(now))}" r="7" fill="#1E3FA6" stroke="#FBFCF9" stroke-width="3"/><text x="${X(8.6)}" y="${Y(1222)-14}" text-anchor="middle">cone 6, 1,222°</text>`;
+document.getElementById('chart').innerHTML=s;
+const G={i:'#8A4326',a:'#C9B48A',c:'#86A998',w:'#FFFFFF',k:'#2E3431'};
+const shelves=[['Top','Ana, 7 bowls',[[17,'c'],[17,'c'],[17,'c'],[13,'w'],[13,'w'],[17,'c'],[17,'c']]],['Middle','Tom, 1 vase and 6 cups',[[24,'i'],[12,'a'],[12,'a'],[12,'a'],[12,'a'],[12,'a'],[12,'a']]],['Bottom','Yusuf, 4 plates',[[29,'k'],[29,'w'],[29,'k'],[29,'w']]]];
+document.getElementById('shelves').innerHTML=shelves.map(([n,who,p])=>{let x=0;const w=p.reduce((a,[r])=>a+2*r,0),g=(264-w)/(p.length-1);
+  return `<div class="shelf"><p>${n}<span>${who}</span></p><svg viewBox="0 0 264 60">${p.map(([r,c])=>{const cx=x+r;x+=2*r+g;return `<circle cx="${cx}" cy="30" r="${r-.75}" fill="${G[c]}" stroke="rgb(29 35 32/.14)"/><circle cx="${cx}" cy="30" r="${r*.62}" fill="none" stroke="rgb(29 35 32/.13)"/>`}).join('')}</svg></div>`}).join('');
+</script>
+</body>
+</html>
