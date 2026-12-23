@@ -1,0 +1,211 @@
+{
+  "year": 2026,
+  "name": "Theo Adeyemi",
+  "title": "2026, slower on purpose",
+  "lede": "Twenty-two books, nine places and a vegetable garden that mostly worked.",
+  "look": "meadow",
+  "years": [
+    {
+      "label": "2025",
+      "href": "https://example.com/2025"
+    }
+  ],
+  "footnote": "Counted by hand, in a notebook",
+  "sections": [
+    {
+      "name": "Reading and watching",
+      "tiles": [
+        {
+          "kind": "shelf",
+          "wide": true,
+          "words": "books, and one of them twice",
+          "books": "data/books.json",
+          "logo": "goodreads",
+          "source": "invented"
+        },
+        {
+          "kind": "things",
+          "number": 63,
+          "icon": "ticket",
+          "highlight": 9,
+          "words": "films, nine in a cinema",
+          "logo": "letterboxd",
+          "source": "invented"
+        },
+        {
+          "kind": "list",
+          "text": "Agnès Varda",
+          "words": "the director of my year",
+          "list": [
+            {
+              "name": "Agnès Varda",
+              "value": 7,
+              "text": "7 films"
+            },
+            {
+              "name": "Yasujiro Ozu",
+              "value": 5,
+              "text": "5"
+            },
+            {
+              "name": "Céline Sciamma",
+              "value": 3,
+              "text": "3"
+            }
+          ],
+          "source": "invented"
+        }
+      ]
+    },
+    {
+      "name": "Out of the house",
+      "tiles": [
+        {
+          "kind": "stamps",
+          "words": "places I had never been to",
+          "unit": "places",
+          "places": [
+            {
+              "name": "Porto",
+              "code": null,
+              "date": "Feb"
+            },
+            {
+              "name": "Sintra",
+              "code": null,
+              "date": "Feb"
+            },
+            {
+              "name": "Lagos",
+              "code": null,
+              "date": "Apr"
+            },
+            {
+              "name": "Ibadan",
+              "code": null,
+              "date": "Apr"
+            },
+            {
+              "name": "Isle of Skye",
+              "code": "SKYE",
+              "date": "Jul"
+            },
+            {
+              "name": "Ghent",
+              "code": null,
+              "date": "Aug"
+            },
+            {
+              "name": "Lille",
+              "code": null,
+              "date": "Aug"
+            },
+            {
+              "name": "Whitby",
+              "code": null,
+              "date": "Oct"
+            },
+            {
+              "name": "Tromsø",
+              "code": null,
+              "date": "Dec"
+            }
+          ],
+          "source": "invented"
+        },
+        {
+          "kind": "garden",
+          "words": "kilos out of the garden",
+          "unit": "kilos",
+          "unit_one": "kilo",
+          "months": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            5,
+            9,
+            13,
+            11,
+            6,
+            2,
+            0
+          ],
+          "source": "invented"
+        },
+        {
+          "kind": "record",
+          "number": 31400,
+          "words": "minutes of music",
+          "label_top": "523 hours",
+          "label_bottom": "87 artists",
+          "logo": "applemusic",
+          "source": "invented"
+        },
+        {
+          "kind": "clock",
+          "text": "6:00",
+          "words": "when I am at my best",
+          "unit": "walks",
+          "hours": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            14,
+            41,
+            33,
+            12,
+            4,
+            3,
+            2,
+            5,
+            6,
+            3,
+            2,
+            4,
+            9,
+            17,
+            12,
+            6,
+            3,
+            1,
+            0
+          ],
+          "source": "invented"
+        },
+        {
+          "kind": "bars",
+          "words": "km on foot",
+          "unit": "km",
+          "exact": false,
+          "months": [
+            96,
+            88,
+            121,
+            143,
+            160,
+            171,
+            214,
+            236,
+            158,
+            149,
+            102,
+            91
+          ],
+          "source": "invented"
+        },
+        {
+          "kind": "days",
+          "words": "mornings I wrote before school",
+          "unit": "mornings",
+          "icon": "dot",
+          "dates": "data/mornings.json",
+          "source": "invented"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "year": 2026,
+  "until": "2026-12-19",
+  "name": "Mira Solberg",
+  "title": "2026, the year I went out on my own",
+  "lede": "I left my job in March, ran my first half marathon in October and stopped being afraid of the gym.",
+  "url": "https://example.com/2026",
+  "look": "ember",
+  "sections": [
+    {
+      "name": "Work",
+      "tiles": [
+        {
+          "kind": "calendar",
+          "words": "commits, most of them after I quit",
+          "unit": "commits",
+          "unit_one": "commit",
+          "days": "data/commits.json",
+          "logo": "github",
+          "source": "invented"
+        },
+        {
+          "kind": "versus",
+          "number": 48200,
+          "prefix": "$",
+          "words": "from five clients, for 1,130 hours",
+          "up": {
+            "unit": "hours",
+            "icon": "dot"
+          },
+          "down": {
+            "prefix": "$",
+            "icon": "square"
+          },
+          "items": [
+            {
+              "name": "Fjord Bank",
+              "up": 410,
+              "down": 21500
+            },
+            {
+              "name": "Tern",
+              "up": 260,
+              "down": 12400
+            },
+            {
+              "name": "Oslo Zoo",
+              "up": 220,
+              "down": 7300
+            },
+            {
+              "name": "Kaffa",
+              "up": 150,
+              "down": 4600
+            },
+            {
+              "name": "A friend",
+              "up": 90,
+              "down": 2400
+            }
+          ],
+          "source": "invented"
+        }
+      ]
+    },
+    {
+      "name": "Health",
+      "tiles": [
+        {
+          "kind": "years",
+          "age": 30.4,
+          "passport": 34,
+          "words": "years younger, says my watch",
+          "logo": "fitbit",
+          "source": "invented"
+        },
+        {
+          "kind": "barbell",
+          "weight": 60,
+          "words": "the bar I was afraid of",
+          "lifts": [
+            {
+              "name": "Deadlift",
+              "reps": 10
+            },
+            {
+              "name": "Squat",
+              "reps": 7
+            },
+            {
+              "name": "Bench",
+              "reps": 2
+            }
+          ],
+          "source": "invented"
+        },
+        {
+          "kind": "before_after",
+          "number": 21.1,
+          "suffix": " km",
+          "words": "in one go, from five",
+          "before": {
+            "label": "January",
+            "piles": [
+              5
+            ]
+          },
+          "after": {
+            "label": "October",
+            "piles": [
+              21
+            ]
+          },
+          "source": "invented"
+        },
+        {
+          "kind": "blocks",
+          "words": "workouts, 104 of them runs",
+          "unit": "workouts",
+          "kinds": [
+            {
+              "name": "Runs",
+              "months": [
+                3,
+                4,
+                7,
+                9,
+                10,
+                12,
+                11,
+                13,
+                15,
+                12,
+                5,
+                3
+              ]
+            },
+            {
+              "name": "Gym",
+              "months": [
+                6,
+                5,
+                6,
+                4,
+                5,
+                3,
+                2,
+                3,
+                4,
+                5,
+                8,
+                6
+              ]
+            },
+            {
+              "name": "Yoga",
+              "months": [
+                2,
+                2,
+                3,
+                1,
+                2,
+                4,
+                3,
+                2,
+                1,
+                2,
+                3,
+                2
+              ]
+            },
+            {
+              "name": "Skiing",
+              "months": [
+                8,
+                9,
+                4,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                5
+              ]
+            }
+          ],
+          "logo": "strava",
+          "source": "invented"
+        }
+      ]
+    },
+    {
+      "name": "People",
+      "tiles": [
+        {
+          "kind": "things",
+          "number": 284,
+          "from": 61,
+          "icon": "person",
+          "words": "newsletter readers, up from 61",
+          "logo": "substack",
+          "list": [
+            {
+              "name": "Why I quit",
+              "value": 4120
+            },
+            {
+              "name": "What I charge",
+              "value": 2260
+            },
+            {
+              "name": "A slow website",
+              "value": 730
+            }
+          ],
+          "source": "invented"
+        },
+        {
+          "kind": "climb",
+          "words": "followers on LinkedIn",
+          "unit": "new followers",
+          "totals": "data/followers.json",
+          "logo": "linkedin",
+          "source": "invented"
+        },
+        {
+          "kind": "days",
+          "words": "days with Pelle, our dog",
+          "unit": "days with Pelle",
+          "icon": "heart",
+          "source": "invented"
+        }
+      ]
+    },
+    {
+      "name": "Fun",
+      "tiles": [
+        {
+          "kind": "crowd",
+          "top": 0.5,
+          "words": "of Big Thief listeners",
+          "logo": "spotify",
+          "source": "invented"
+        },
+        {
+          "kind": "streak",
+          "number": 41,
+          "words": "days of Italian in a row",
+          "logo": "duolingo",
+          "source": "invented"
+        }
+      ]
+    }
+  ]
+}

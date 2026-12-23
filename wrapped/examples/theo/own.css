@@ -1,0 +1,18 @@
+.garden .pile {
+  fill: var(--ink);
+}
+
+.garden .stem {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5px;
+  stroke-linecap: round;
+}
+
+.garden .best .pile {
+  fill: var(--accent);
+}
+
+.garden .best .stem {
+  stroke: var(--accent);
+}

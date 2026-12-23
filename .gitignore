@@ -7,3 +7,11 @@ __pycache__/
 *.session-journal
 *.config
 ContactsCleanup/
+# What the scripts make
+wrapped/examples/*/site/
+wrapped/examples/*/share/
+wrapped/examples/*/check/
+wrapped/examples/*/.cache/
+wrapped/examples/*/looks.*
+# pack.py
+dist/

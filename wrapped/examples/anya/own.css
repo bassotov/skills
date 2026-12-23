@@ -1,0 +1,13 @@
+.teeth .tooth {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.5px;
+}
+
+.teeth .gap {
+  fill: var(--dot);
+}
+
+.k-khachapuri .cheese {
+  fill: var(--tile);
+}
