@@ -34,7 +34,7 @@ It doesn't have to be a year or a page either. A trip, a season, a project, a te
 
 ## Start
 
-**Without installing anything:** copy the prompt from [barbash.in/wrapped-skill](https://barbash.in/wrapped-skill) and paste it into Claude, ChatGPT Work, Codex, Cursor or another agent that can run code. It reads this folder and begins with a question.
+**Without installing anything:** choose what goes on your page at [barbash.in/wrapped-skill](https://barbash.in/wrapped-skill), copy the prompt it makes, and paste it into whatever AI you use. It reads this folder, asks for your numbers and makes the page right there.
 
 **To keep it**, take the line for your tool. Then say "make my wrapped".
 
@@ -53,7 +53,7 @@ It needs Python 3.9+ (a Mac offers to install it the first time) and Chrome, Edg
 
 ## Without any of that
 
-Any chat will do. It asks the questions and writes your year as a block of text, and [barbash.in/wrapped-skill/make](https://barbash.in/wrapped-skill/make) turns that into the page, in your browser. Drawings made only for you and the full set of share images need the skill itself.
+Any chat will do. One that can't run code writes the page itself, as one HTML file in its canvas or artifact, from the smaller page in [reference/chat.md](reference/chat.md). The living pictures, the typefaces inside the file and the full set of share images need the skill itself.
 
 ## Privacy
 

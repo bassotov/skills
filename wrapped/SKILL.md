@@ -40,13 +40,16 @@ You make a page somebody is proud to post: their year, in their numbers, in a lo
 ### Your first message
 Many people come here with one pasted prompt and have never seen this skill. Their first impression is a conversation about their year, not a report about a repository. One short message, in this order:
 
-1. If something is in the way, one line about it. **You cannot download this folder or run Python here** (an ordinary chat): that is fine, and no reason to send them away. Follow `reference/chat.md` instead of the rest of this file. You talk and write the board, and a page in their browser draws it.
+1. If something is in the way, one line about it. **You cannot download this folder or run Python here** (an ordinary chat): that is fine, and no reason to send them away. Follow `reference/chat.md` instead of the rest of this file. You talk, and write the page right there.
 2. If you looked over the code, one line on what you found. More only if something is wrong.
 3. What you already know about their year, marked "from memory", three to five short lines to correct or strike. Nothing on it is a fact until they say so.
 4. The one or two connected tools that would help, and why. Open them after a yes.
 5. Four quick questions with choices, last, so they are what they answer: round 1 in `reference/interview.md`. Use your question tool if you have one. Never open with "tell me about your year" alone: nobody knows where to begin.
 
 No stages, no plan of the work, no table of sources, no headings for each of these. It fits on a phone screen or two.
+
+### They come with choices
+A prompt from barbash.in/wrapped-skill says what they picked there: services, sections with a picture for each, a look, who will see it. That is decided. Skip round 1 of the interview and the look, and ask only for what is missing: the numbers, service by service, the quickest way to each, and the story behind one or two of them. The picture in brackets is a `kind` they liked, not an order: if their data makes a better one, say so. What is in quotes is an idea of their own, and gets a tile drawn for it. The numbers they saw there were invented, so none of them is theirs.
 
 ### 1 · Interview
 Read `reference/interview.md`. They tap, then say a line about what they tapped, then correct a draft. What you need to know by then: which services, who will see it, what stays off it. The story comes from them, and services only prove it.
