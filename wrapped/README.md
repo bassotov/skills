@@ -47,7 +47,7 @@ It doesn't have to be a year or a page either. A trip, a season, a project, a te
 
 Or by hand: clone this repository and link `wrapped/` into `~/.claude/skills/` or `~/.agents/skills/`.
 
-Have at hand: two minutes to talk about your year, your usernames, and any year-end screenshots.
+It starts with four questions you answer with a tap. Have at hand: your usernames and any year-end screenshots.
 
 It needs Python 3.9+ (a Mac offers to install it the first time) and Chrome, Edge, Brave or Chromium for the images. Chat apps bring their own Python. What is different there: [reference/places.md](reference/places.md).
 

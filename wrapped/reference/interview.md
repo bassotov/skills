@@ -1,10 +1,10 @@
 # The interview
 
-About five minutes of their time before they see something. Two rounds at most before the storyboard. Skip whatever they already told you, and match their language and tone.
+"Tell me about your year" is a blank page, and most people close it. So they never start from nothing: they tap, then say one line about what they tapped, then correct a draft. Two to three minutes until they see their board as a plan. Skip whatever they already told you, and match their language and tone.
 
 ## Before you ask: what you already know
 
-If you have a memory, earlier chats or an open project, begin with what they say about this year: three to eight short lines, then the first question in the same message.
+If you have a memory, earlier chats or an open project, begin with what they say about this year: three to five lines of a few words each, then round 1 in the same message. It is there to be corrected and to make the choices below theirs, not to impress.
 
 > From memory, so correct me or strike what is wrong:
 > 1. You moved to Lisbon in spring
@@ -17,34 +17,39 @@ If you have a memory, earlier chats or an open project, begin with what they say
 - Tools they connected (calendar, mail, GitHub, notes) are not memory. Name the one or two that would help and what you would take from them ("your calendar, to count trips"), and open them after a yes.
 - You know nothing? Say so in half a sentence and go on. Do not guess to fill the list.
 
-## Round 1: the telling
+## Round 1: four taps
 
-One message, in chat, under that list, because the answer is a story and not a choice:
+With a question tool (AskUserQuestion, a form, buttons): one round of these four. Without one: the same four as a numbered list with lettered choices, and a line that shows how to answer: "Like this: 1 a c, 2 b, 3 a, 4 b". Nothing else in that message asks for anything.
 
-> Let's make your 2026. Tell me about it as you'd tell a friend: what changed, what you're proud of, what was hard, what was funny, who was there. Two minutes of voice typing is perfect, messy is fine.
->
-> And drop anything you already have: links, usernames, screenshots of year-end recaps, exports, notes.
+**Write the choices for this person.** From what you know, "Brim and Soka", "Three weeks in Peru", "Learning to swim", not "Work", "Travel", "Sport". The general ones below are only for people you know nothing about. Four choices at most, and "something else" is always possible.
 
-If they are stuck, offer two or three of these, never all: What did you do for the first time? What would last December's you not believe? What did you do more than anybody around you? What did you stop? What is the smallest thing you are proud of? What did you keep doing when it was boring?
+1. **What was your 2026 mostly about?** (several) Something I built or my work · My body: sport, health · People: family, love, friends · Places or a move
+2. **Which of these did it have?** (several) A first · A record · A big change · Something small I kept doing
+   *These become the best tiles.*
+3. **Where could the numbers be?** (several) Music, books, films · Sport and health apps · Work, code or social media · My head, my photos, a notebook
+   *I'll tell you the quickest way for each. A screenshot is enough.*
+4. **Who will see it?** Anyone, I'll post it · Friends and family · Work · Only me
+
+End with one line for those who would rather talk: "Or skip all that and just tell me about it, a voice note's worth, messy is fine."
+
+## Round 2: a line each
+
+Ask only about what they picked, three questions at most, each answered in one line and each with an example of how small an answer can be:
+
+> Three quick ones, a line each:
+> 1. The first: what was it, and roughly when? ("Open-water swim, August, terrified")
+> 2. The small thing you kept doing: how often, more or less? ("Called Mum most Sundays")
+> 3. What is the number you'd be proudest to show?
+
+Add what you need to collect, as one short list, and the taps for **what should stay off it**: Money · Health · Other people's names · My employer or clients.
+
+When they are stuck, offer one of these, not all: What would last December's you not believe? What did you do more than anybody around you? What did you stop?
 
 Listen for: a turning point (title), firsts and records (tiles), a before and after, people, the odd detail only they have. That detail is often the best tile on the board.
 
-## Round 2: the quick ones
+## Round 3: the storyboard, early
 
-One round, with the question tool if you have one (up to 4 questions), otherwise a numbered list. Drop a question they have answered. Offer only services that make sense for this person.
-
-1. **Where does your year live?** (several) Music · Sport and health · Code · Books and films · Social media · Work and money · Language apps · A notebook, photos or a calendar
-   *So I know what to look for.*
-2. **Who will see it?** Anyone, I'll post it · Friends and family · Colleagues or clients · Only me
-   *It decides the tone and what stays off.*
-3. **What should not be on it?** (several) Money · Health and weight · Other people's names · My employer or clients · Where I live · Nothing, all fine
-   *Better to know now than after it is posted.*
-4. **How should it feel?** Calm and precise · Warm and personal · Loud and fun · Surprise me
-   *You choose colours and typefaces later, by eye. This is a first direction.*
-
-Then say what you took from it, what you will fetch yourself, and the one list of things you need from them.
-
-## Round 3: the storyboard
+Show it as soon as you have five or six ideas, with gaps: "Calls to Mum: how many, about?" People correct a draft gladly and write one never. It is where the good stories come out.
 
 A table they can veto, then one question: what is missing, and what would you cut? Push gently when a tile is only a number: "412 km is fine. Was there one run you remember?"
 

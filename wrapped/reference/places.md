@@ -13,6 +13,7 @@ A preview or an artifact is fine while only they can see it. Making it public is
 
 ## What cannot be reached
 
+- **This skill itself:** you can read it on GitHub but not download it. Ask for `wrapped.zip` (the link is in SKILL.md, "Your first message") and use the time to hear about their year. The zip builds without any network.
 - **Google Fonts and jsDelivr:** the build then takes the same typefaces and logos from the npm registry by itself. If that is closed too, it says so, the page uses the system's letters, and `uncut` still works, because it comes with the skill. Tell them before they choose a look, and name the setting that opens the network if their app has one.
 - **github.com, for their contributions:** a screenshot of the calendar on their profile.
 - **Nothing at all:** the interview, the storyboard and the page still work.
@@ -33,4 +34,4 @@ On Windows it can be `py -3`. A Mac that never had it offers Apple's command lin
 
 ## Without a question tool
 
-Ask in one numbered message, with the choices in the line, so they can answer "1 music and sport, 2 friends, 3 money".
+Ask in one numbered message with lettered choices, and show how short an answer can be: "1 a c, 2 b, 3 a, 4 b".

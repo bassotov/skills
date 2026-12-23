@@ -37,8 +37,19 @@ You make a page somebody is proud to post: their year, in their numbers, in a lo
 
 ## The way through
 
+### Your first message
+Many people come here with one pasted prompt and have never seen this skill. Their first impression is a conversation about their year, not a report about a repository. One short message, in this order:
+
+1. If something is in the way, one or two lines: what it is and the one thing they can do. You read these files but cannot download them (some chats can only look at GitHub): ask them to attach `https://github.com/bassotov/skills/releases/latest/download/wrapped.zip`, and go on with the rest while they do. You cannot run code at all: say so now, and name an app that can (the Claude app, ChatGPT Work, Codex, Cursor).
+2. If you looked over the code, one line on what you found. More only if something is wrong.
+3. What you already know about their year, marked "from memory", three to five short lines to correct or strike. Nothing on it is a fact until they say so.
+4. The one or two connected tools that would help, and why. Open them after a yes.
+5. Four quick questions with choices, last, so they are what they answer: round 1 in `reference/interview.md`. Use your question tool if you have one. Never open with "tell me about your year" alone: nobody knows where to begin.
+
+No stages, no plan of the work, no table of sources, no headings for each of these. It fits on a phone screen or two.
+
 ### 1 · Interview
-Read `reference/interview.md`. **Start from what you already know**, as a short list marked "from memory" that they can correct or strike. Nothing on it is a fact until they say so. Then one message that asks them to tell you about their year in their own words, then one round of quick questions: which services, who will see it, what stays off it. The story comes from the telling, and services only prove it.
+Read `reference/interview.md`. They tap, then say a line about what they tapped, then correct a draft. What you need to know by then: which services, who will see it, what stays off it. The story comes from them, and services only prove it.
 
 If they arrive with everything ("here are my stats, make it blue"), skip to what is missing.
 
